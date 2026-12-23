@@ -1,0 +1,43 @@
+{
+  "workflow": "",
+  "owner": "",
+  "allowed_actions": "",
+  "prohibited_actions": "",
+  "baseline": "",
+  "benefit_threshold": "",
+  "error_ceiling": "",
+  "stop_conditions": "",
+  "rollback_owner": "",
+  "controls": {
+    "access": {
+      "status": "pending",
+      "reviewer": "",
+      "evidence": ""
+    },
+    "quality": {
+      "status": "pending",
+      "reviewer": "",
+      "evidence": ""
+    },
+    "economics": {
+      "status": "pending",
+      "reviewer": "",
+      "evidence": ""
+    },
+    "human_review": {
+      "status": "pending",
+      "reviewer": "",
+      "evidence": ""
+    },
+    "recovery": {
+      "status": "pending",
+      "reviewer": "",
+      "evidence": ""
+    },
+    "monitoring": {
+      "status": "pending",
+      "reviewer": "",
+      "evidence": ""
+    }
+  }
+}
